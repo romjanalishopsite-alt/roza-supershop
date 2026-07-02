@@ -1,0 +1,28 @@
+{
+  "name": "Roza SuperShop — অনলাইন শপিং",
+  "short_name": "Roza Shop",
+  "description": "Roza SuperShop — আপনার বিশ্বস্ত অনলাইন সুপারশপ। তাজা পণ্য, সেরা দাম, দ্রুত ডেলিভারি।",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0a0a0f",
+  "lang": "bn",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "food"],
+  "screenshots": []
+}
